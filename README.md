@@ -12,11 +12,11 @@ At the beginning of each level, time is heavily slowed, allowing the player to p
 
 ### Key Gameplay Elements
 
-- 3D parkour movement (wall-running, sliding, jumping, sprinting, **double jump**)  
+- 3D parkour movement (wall-running, sliding, jumping, sprinting, double jump)  
 - Physics-based ragdoll enemies  
 - Melee combat using a sword  
 - Dynamic time manipulation tied to enemy eliminations  
-- **Enemy launch mechanic:** the player can launch onto enemies from a distance if a raycast detects them within a specific range  
+- Enemy launch mechanic: the player can launch onto enemies from a distance if a raycast detects them within a specific range  
 - Emphasis on strategy before action  
 
 ### Project Details
@@ -29,7 +29,7 @@ At the beginning of each level, time is heavily slowed, allowing the player to p
 This repository reflects hands-on experimentation with:
 
 - 3D movement systems including wall-running, sliding, jumping, sprinting, and **double jump**  
-- Combat mechanics including melee attacks and **launching onto enemies via raycast**  
+- Combat mechanics including melee attacks and launching onto enemies  
 - Physics interactions and ragdoll-based enemy responses  
 - Dynamic time manipulation tied to gameplay events  
 
